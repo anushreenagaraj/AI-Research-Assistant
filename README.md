@@ -8,7 +8,8 @@ A fully offline research assistant using local LLMs (Llama 3.1, Mistral, CodeLla
 
 This system allows researchers to upload scientific documents, generate AI summaries, query the content in natural language, and monitor AI safety with confidence scoring, hallucination detection, and audit logging.
 
-🚀 Core Features 📄 Document Processing
+🚀 Core Features
+📄 Document Processing
 
 PDF Upload & Text Extraction: Extract text using PyPDF2.
 
@@ -69,24 +70,12 @@ AI Integration:
 Default: Llama 3.1 / Mistral / CodeLlama
 
 Optional: GPT-5 for more advanced summarization and query capabilities.
-AI Research Assistant – Local LLM System
-A fully offline, 100% free AI research assistant using local LLMs, MongoDB storage, and professional UI with smart fallback.
+## 🚀 Super Simple Setup
 
-🆓 What You Get (100% Free)
-🤖 AI Features
-Local LLM: Llama 3.1, Mistral, or CodeLlama running on your computer.
-Smart Fallback: Keyword-based system if AI is unavailable.
-Same UI: Identical professional interface for both AI and fallback modes.
-All Safeguards: Confidence scoring, hallucination detection, audit logs.
-💾 Database
-Local MongoDB: Free forever.
-MongoDB Atlas: 512MB free tier supported.
-Full functionality: Document storage, query history, and metrics.
-🚀 Super Simple Setup
-Step 1: Install Ollama
-Windows: Download
-macOS/Linux:
-
+### Step 1: Install Ollama
+**Windows:** [Download](https://ollama.ai/download)  
+**macOS/Linux:**
+```bash
 curl -fsSL https://ollama.ai/install.sh | sh
 Step 2: Start Ollama
 bash
@@ -99,8 +88,8 @@ ollama pull llama3.1:8b
 Step 4: Setup Your Project
 bash
 Copy code
-mkdir ai-research-assistant
-cd ai-research-assistant
+mkdir ai-research-free
+cd ai-research-free
 
 # Copy project files:
 # - backend/server.py
@@ -162,8 +151,8 @@ ollama serve
 ollama pull llama3.1:8b
 
 # 4. Setup project
-mkdir ai-research-assistant
-cd ai-research-assistant
+mkdir ai-research-free
+cd ai-research-free
 
 # 5. Create project files
 # server.py, requirements.txt, .env, run_server.py
